@@ -1,0 +1,24 @@
+hostname SW1
+vlan 10
+ name HR
+vlan 20
+ name FINANCE
+vlan 30
+ name IT
+vlan 40
+ name SERVERS
+interface range fa0/1 - 7
+ switchport mode access
+ switchport access vlan 10
+interface range fa0/8 - 14
+ switchport mode access
+ switchport access vlan 20
+interface range fa0/15 - 21
+ switchport mode access
+ switchport access vlan 30
+interface fa0/22
+ switchport mode access
+ switchport access vlan 40
+interface g0/1
+ switchport mode trunk
+end
